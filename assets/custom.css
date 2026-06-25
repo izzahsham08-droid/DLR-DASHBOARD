@@ -1,0 +1,216 @@
+/* ========================================================================
+   DLR Dashboard – Light Theme
+   Clean white/light-blue design, high readability
+   ======================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-page:      #f0f4f8;
+  --bg-card:      #ffffff;
+  --bg-navbar:    #ffffff;
+  --border-card:  #dde4ee;
+  --shadow-card:  0 2px 10px rgba(30, 42, 58, 0.08);
+  --accent-blue:  #1d4ed8;
+  --accent-green: #059669;
+  --accent-amber: #b45309;
+  --accent-red:   #dc2626;
+  --accent-purple:#7c3aed;
+  --text-primary: #1e2a3a;
+  --text-muted:   #64748b;
+  --tab-active:   #1d4ed8;
+  --tab-border:   #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+
+body, .dash-application {
+  background-color: var(--bg-page) !important;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-primary);
+}
+
+/* ── Navbar ── */
+.dlr-navbar {
+  background: var(--bg-navbar);
+  border-bottom: 3px solid var(--accent-blue);
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 8px rgba(30, 42, 58, 0.07);
+}
+
+.dlr-navbar .nav-icon {
+  font-size: 30px;
+}
+
+.dlr-navbar h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+.dlr-navbar .nav-sub {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin: 2px 0 0 0;
+}
+
+/* ── KPI Cards ── */
+.kpi-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 18px 22px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.kpi-card:hover {
+  box-shadow: 0 6px 20px rgba(29, 78, 216, 0.12);
+  transform: translateY(-1px);
+}
+
+.kpi-label {
+  font-size: 0.70rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.kpi-unit {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-left: 3px;
+  font-weight: 400;
+}
+
+.kpi-sub {
+  font-size: 0.70rem;
+  color: var(--text-muted);
+  margin-top: 5px;
+}
+
+/* ── Filter Bar ── */
+.filter-bar {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.filter-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Tabs ── */
+.custom-tabs .tab {
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  color: var(--text-muted) !important;
+  font-size: 0.80rem;
+  font-weight: 500;
+  padding: 10px 14px !important;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.custom-tabs .tab--selected {
+  color: var(--accent-blue) !important;
+  border-bottom: 2px solid var(--accent-blue) !important;
+  background-color: transparent !important;
+  font-weight: 600;
+}
+
+.custom-tabs .tab:hover:not(.tab--selected) {
+  color: var(--text-primary) !important;
+  border-bottom: 2px solid var(--border-card) !important;
+}
+
+/* Tabs container bottom border */
+.custom-tabs {
+  border-bottom: 1px solid var(--border-card) !important;
+}
+
+.tab-content {
+  background: transparent !important;
+  border: none !important;
+  padding-top: 16px;
+}
+
+/* ── Graph containers ── */
+.graph-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 8px 6px 6px;
+  box-shadow: var(--shadow-card);
+}
+
+/* ── DatePickerRange ── */
+.DateInput_input {
+  background-color: #f8fafc !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-card) !important;
+  border-radius: 6px !important;
+  font-size: 0.82rem !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.DateRangePickerInput {
+  background-color: #f8fafc !important;
+  border: 1px solid var(--border-card) !important;
+  border-radius: 8px !important;
+}
+
+.DateRangePickerInput__withBorder {
+  border: 1px solid var(--border-card) !important;
+}
+
+/* ── Toggle switch ── */
+.form-check-input:checked {
+  background-color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+}
+
+.form-check-label {
+  color: var(--text-primary) !important;
+  font-size: 0.85rem;
+}
+
+/* ── Section heading inside tabs ── */
+.tab-section-title {
+  font-size: 0.70rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 10px 4px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-page); }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-blue); }
